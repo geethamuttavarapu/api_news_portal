@@ -9,30 +9,33 @@
 </head>
 
 <body>
-    <div class="background"></div>
-
     <main class="container">
+
         <h1 class="title">Live News Portal</h1>
         <p class="subtitle">Bringing the world’s stories to your screen.</p>
 
         <!-- Language Selector -->
         <div class="language-wrapper">
             <select id="languageSelect">
-                <option value="en">English</option>
-                <option value="hi">Hindi</option>
-                <option value="te">Telugu</option>
-                <option value="ta">Tamil</option>
-                <option value="kn">Kannada</option>
-            </select>
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="te">Telugu</option>
+            <option value="ta">Tamil</option>
+            <option value="kn">Kannada</option>
+        </select>
         </div>
 
+        <!-- Search -->
         <div class="search-wrapper">
-            <input type="text" id="searchInput" placeholder="Search news..." autocomplete="off" />
+            <input id="searchInput" type="text" placeholder="Search news..." autocomplete="off" />
+            <span id="clearBtn">×</span>
             <button id="searchBtn">Search</button>
             <ul id="suggestions"></ul>
         </div>
 
+        <!-- News -->
         <section id="newsContainer" class="news-grid"></section>
+
     </main>
 
     <script src="script.js"></script>

@@ -6,97 +6,64 @@
 }
 
 body {
+    background: #000;
+    color: #fff;
     min-height: 100vh;
-    background: black;
-    color: white;
-    overflow-x: hidden;
 }
-
-
-/* Animated background */
-
-.background {
-    position: fixed;
-    inset: 0;
-    background: linear-gradient(120deg, #ff004c, #00e0ff, #7cff00);
-    animation: gradient 6s infinite alternate;
-    filter: blur(120px);
-    z-index: -1;
-}
-
-@keyframes gradient {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        transform: translateX(-200px);
-    }
-}
-
-
-/* Main container */
 
 .container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    text-align: center;
     padding: 40px 20px;
 }
 
 .title {
-    margin-bottom: 30px;
-    font-size: 2.5rem;
-    letter-spacing: 1px;
+    font-size: 2.6rem;
+    margin-bottom: 10px;
 }
 
 .subtitle {
-    margin-top: -15px;
+    color: #bbb;
     margin-bottom: 30px;
-    font-size: 1rem;
-    color: #ccc;
-    letter-spacing: 0.5px;
-    text-align: center;
 }
 
 
-/* LANGUAGE SELECTOR */
-
-.language-wrapper {
-    margin-bottom: 25px;
-}
+/* Language */
 
 .language-wrapper select {
-    padding: 10px 22px;
-    border-radius: 20px;
-    border: none;
     background: #111;
-    color: white;
-    font-size: 0.95rem;
-    cursor: pointer;
-    outline: none;
-}
-
-.language-wrapper select:hover {
-    background: #222;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
 }
 
 
-/* SEARCH BAR */
+/* Search */
 
 .search-wrapper {
     position: relative;
-    width: 100%;
     max-width: 600px;
-    margin-bottom: 40px;
+    margin: auto;
 }
 
 .search-wrapper input {
     width: 100%;
-    padding: 15px 60px 15px 20px;
-    border-radius: 30px;
+    padding: 15px 90px 15px 20px;
+    border-radius: 40px;
     border: none;
     font-size: 1rem;
-    outline: none;
+}
+
+#clearBtn {
+    position: absolute;
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+    font-size: 18px;
+    display: none;
 }
 
 .search-wrapper button {
@@ -105,35 +72,29 @@ body {
     top: 5px;
     bottom: 5px;
     padding: 0 20px;
-    border-radius: 25px;
+    border-radius: 30px;
     border: none;
+    background: #000;
+    color: #fff;
     cursor: pointer;
-    background: #111;
-    color: white;
-}
-
-.search-wrapper button:hover {
-    background: #222;
 }
 
 
-/* SUGGESTIONS */
+/* Suggestions */
 
 #suggestions {
-    list-style: none;
     position: absolute;
     width: 100%;
     background: #111;
-    border-radius: 0 0 20px 20px;
+    list-style: none;
     margin-top: 5px;
-    max-height: 200px;
-    overflow-y: auto;
+    border-radius: 10px;
     display: none;
     z-index: 10;
 }
 
 #suggestions li {
-    padding: 12px 20px;
+    padding: 12px;
     cursor: pointer;
 }
 
@@ -142,27 +103,25 @@ body {
 }
 
 
-/* NEWS GRID */
+/* News Grid */
 
 .news-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 20px;
-    width: 100%;
+    margin-top: 50px;
     max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-
-/* NEWS CARD */
-
 .news-card {
-    background: rgba(0, 0, 0, 0.6);
-    padding: 20px;
+    background: #111;
     border-radius: 20px;
-    transition: transform 0.3s;
+    padding: 15px;
     text-decoration: none;
-    color: inherit;
-    display: block;
+    color: #fff;
+    transition: transform 0.3s;
 }
 
 .news-card:hover {
@@ -172,12 +131,12 @@ body {
 .news-card img {
     width: 100%;
     border-radius: 15px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .news-card h3 {
-    font-size: 1.1rem;
-    margin-bottom: 10px;
+    font-size: 1rem;
+    margin-bottom: 6px;
 }
 
 .news-card p {
