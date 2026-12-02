@@ -2,10 +2,6 @@
 
 A responsive **Live News Portal** built using HTML, CSS, and JavaScript. The application fetches news articles dynamically from the **NewsData.io API** and allows users to search for news, select different languages, and browse continuously updated articles.
 
-## 🌐 Live Demo
-
-**[View Live News Portal](https://geethamuttavarapu.github.io/api_news_portal/)**
-
 ---
 
 ## 📌 About the Project
